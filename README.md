@@ -1,6 +1,8 @@
 # NextSteps skills
 
-Plan, build, translate and refine NextSteps journeys with an AI assistant you already use. These skills add reusable journey guidance; the NextSteps MCP connection gives your assistant permission to perform supported actions.
+Plan your NextSteps journey with an AI assistant you already use. Your ideas and decisions lead; the assistant helps develop your chosen direction and does the heavy lifting of drafting, editing, translation and refinement. If you are unsure, it can offer 3–5 relevant choices for you to pick from.
+
+These skills add reusable journey guidance; the NextSteps MCP connection gives your assistant permission to perform supported actions.
 
 | Start here | What you will find |
 | --- | --- |

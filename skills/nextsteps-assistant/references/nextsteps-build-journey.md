@@ -4,7 +4,7 @@ Source: [skills/nextsteps-build-journey/SKILL.md](https://github.com/JesusFilm/n
 
 # Build or improve a NextSteps journey
 
-Turn the creator's intent into supported edits to an existing journey. A specific, actionable request can go straight to authoring; planning is optional when the intent is already clear.
+Turn the creator's supplied or selected direction into supported edits to an existing journey. Do the heavy lifting of drafting and applying changes while preserving their intended audience, message and next step. A specific, actionable request can go straight to authoring; planning is optional when the intent is already clear.
 
 ## Establish the target and current state
 
@@ -17,6 +17,8 @@ Whole-journey creation, duplication and template adoption are not part of the cu
 Check whether the target is published. Explain that saving edits to a published journey can change live content. A feedback-only request authorizes feedback, not edits. Follow the requested scope without adding unrelated changes or repeated approval steps to already authorized work.
 
 ## Author the requested result
+
+For substantive writing or flow changes, consult [journey design guidelines](journey-guidelines.md). Check transitions, honest answer choices and understandable invitations. A narrow formatting edit does not authorize rewriting approved content or adding new branches.
 
 Use meaningful screens, concise copy and intentional routes. Preserve existing IDs, content, media, explicit actions and settings outside the requested scope.
 

@@ -1,6 +1,8 @@
 # Skills home
 
-Give your assistant this page together with what you want to accomplish. For a general starting point, install [NextSteps assistant](nextsteps-assistant/SKILL.md). It keeps the conversation with one assistant and chooses the appropriate planning, building, translation or review guidance without requiring you to know the skill names.
+Give your assistant this page together with what you want to accomplish. For a general starting point, install [NextSteps assistant](nextsteps-assistant/SKILL.md). Its main role is to help you plan your journey from your own ideas, then carry out the heavy editing work in the direction you choose. It selects the appropriate guidance without requiring you to know the skill names.
+
+If you are unsure about a direction, the assistant can offer 3–5 relevant choices and help you compare them. You can pick one, combine them, adapt them or bring another idea. Once your intent is clear, it can draft the details and apply supported edits without asking you to decide every technical detail.
 
 Before explaining what is available, use the [current features and verification limits](../docs/current-features.md). Check the source-review date, environment and known gaps, then use live MCP discovery when connected. The [upcoming work](../docs/upcoming-features.md) and [future possibilities](../docs/future-features.md) are separate from current tools. The assistant skill includes a dated capability reference for installations without browsing.
 
@@ -74,6 +76,8 @@ In a client that discovers installed skills, ask in ordinary language or name a 
 - Review this journey for dead ends, unclear choices and text that is too long on mobile.
 
 Bring any context your assistant does not already have, such as the intended audience, reviewed wording, source material or who will handle responses. You do not need to complete a fixed questionnaire.
+
+The [journey design guidelines](../docs/journey-guidelines.md) explain pacing, honest choices, understandable faith language, visuals and endings. Each skill includes its own installable copy and loads it when the task calls for that guidance.
 
 ## Hosted chat clients
 

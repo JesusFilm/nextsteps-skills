@@ -10,7 +10,8 @@ A small public repository that helps creators use their own assistant to plan, b
 - The main README is the navigation page. Current features, upcoming work, future possibilities and the skills home page are separate documents.
 - Four specialist skills cover plan, build/improve, translate/adapt and review/refine. A fifth, NextSteps assistant, is the recommended single entry point and selects the workflow within one conversation. The skills home page explains selection, installation and use.
 - Skills install independently. Runtime references stay inside each skill folder; no skill depends on a sibling skill or repository-level document being installed. The assistant packages generated copies of the canonical workflow content, current capabilities and setup, loaded only as needed.
-- Planning uses the creator's existing context and asks only about meaningful gaps. It does not impose a fixed interview.
+- Audience-sensitive journey design guidance lives in docs/journey-guidelines.md and is packaged into all five skills. It covers pacing, choices, explanations, visuals, endings and translation intent without promising conversion improvements.
+- The main focus is helping the creator plan their journey. Ideas and creative decisions come from the human; AI clarifies the direction and does the heavy drafting and editing work. If the creator is unsure, offer 3–5 relevant choices for them to select or adapt before expanding the plan. Clear requests can proceed directly without a fixed interview or repeated approval of routine details.
 - Translation uses existing MCP editing and language/media discovery. It preserves structure unless the creator asks for adaptation and records content needing review.
 - Current capabilities include the surrounding Admin experience, including activity indication, eligibility badges, saved-change refresh, setup and connection controls.
 - Every capability statement distinguishes implementation, staging evidence and production availability. Future possibilities are not release commitments.
@@ -30,17 +31,22 @@ skills/
   nextsteps-plan-journey/
     SKILL.md
     agents/openai.yaml
+    references/journey-guidelines.md
   nextsteps-build-journey/
     SKILL.md
     agents/openai.yaml
+    references/journey-guidelines.md
   nextsteps-translate-journey/
     SKILL.md
     agents/openai.yaml
+    references/journey-guidelines.md
   nextsteps-review-journey/
     SKILL.md
     agents/openai.yaml
+    references/journey-guidelines.md
 docs/
   current-features.md
+  journey-guidelines.md
   upcoming-features.md
   future-features.md
   setup.md

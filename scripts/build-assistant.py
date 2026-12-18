@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Bundle standalone assistant references and each skill's MIT license."""
+"""Bundle standalone workflow and design guidance and each skill's MIT license."""
 
 import argparse
 import re
@@ -17,7 +17,7 @@ WORKFLOWS = (
 )
 
 
-def rendered(source):
+def rendered(source, local_links=None):
     content = source.read_text(encoding="utf-8")
     if content.startswith("---\n"):
         content = content.split("---\n", 2)[2].lstrip()
@@ -27,8 +27,11 @@ def rendered(source):
         parsed = urlsplit(target)
         if parsed.scheme or parsed.netloc or not parsed.path:
             return match.group(0)
-        relative = (source.parent / parsed.path).resolve().relative_to(ROOT)
+        resolved = (source.parent / parsed.path).resolve()
         suffix = "#" + parsed.fragment if parsed.fragment else ""
+        if local_links and resolved in local_links:
+            return "[" + match.group(1) + "](" + local_links[resolved] + suffix + ")"
+        relative = resolved.relative_to(ROOT)
         return "[" + match.group(1) + "](" + PUBLIC_ROOT + quote(relative.as_posix()) + suffix + ")"
 
     content = re.sub(r"\[([^\]]+)\]\(([^)]+)\)", public_link, content)
@@ -45,21 +48,28 @@ def main():
     parser.add_argument("--check", action="store_true")
     args = parser.parse_args()
     sources = {
-        name + ".md": ROOT / "skills" / name / "SKILL.md" for name in WORKFLOWS
+        DESTINATION / (name + ".md"): ROOT / "skills" / name / "SKILL.md"
+        for name in WORKFLOWS
     }
     sources.update({
-        "current-features.md": ROOT / "docs/current-features.md",
-        "setup.md": ROOT / "docs/setup.md",
+        DESTINATION / "current-features.md": ROOT / "docs/current-features.md",
+        DESTINATION / "setup.md": ROOT / "docs/setup.md",
     })
+    guidelines = ROOT / "docs/journey-guidelines.md"
+    guideline_copies = {
+        skill.parent / "references/journey-guidelines.md"
+        for skill in (ROOT / "skills").glob("*/SKILL.md")
+    }
+    sources.update({target: guidelines for target in guideline_copies})
+    local_links = {source: "journey-guidelines.md" for source in guideline_copies}
     failures = []
-    for filename, source in sources.items():
-        expected = rendered(source)
-        target = DESTINATION / filename
+    for target, source in sources.items():
+        expected = rendered(source, local_links if target.parent == DESTINATION else None)
         if args.check:
             if not target.is_file() or target.read_text(encoding="utf-8") != expected:
-                failures.append(filename)
+                failures.append(str(target.relative_to(ROOT)))
         else:
-            DESTINATION.mkdir(parents=True, exist_ok=True)
+            target.parent.mkdir(parents=True, exist_ok=True)
             target.write_text(expected, encoding="utf-8")
     license_text = (ROOT / "LICENSE").read_text(encoding="utf-8")
     for skill in (ROOT / "skills").glob("*/SKILL.md"):

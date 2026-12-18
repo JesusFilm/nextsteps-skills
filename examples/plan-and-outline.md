@@ -30,3 +30,14 @@ If the assistant already has the wording and media context, it can propose the o
 | Closing | End clearly and respectfully | No further action required |
 
 The first content proposal should fit the creator's request. It should not add video, signup fields or generated images solely to make the outline look more elaborate.
+
+## When the creator is unsure
+
+If the request were only "I want a prayer journey for students, but I'm not sure what it should do," help the creator choose the purpose before writing the whole journey. For example:
+
+1. Offer a quiet moment for a student carrying a worry.
+2. Explain what prayer means for someone who has never tried it.
+3. Invite a student to explore a question they have about prayer.
+4. Help a student decide whether to start a conversation with the team.
+
+Ask which direction fits what they have in mind, allowing them to combine, adapt or suggest another. Once they choose, draft the brief and connected outline from that idea. The detailed outline above follows an already-specific creator request; it is not the default response to uncertainty.

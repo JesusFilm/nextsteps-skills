@@ -16,7 +16,7 @@ Private meetings, direct messages and real customer journeys are not public exam
 
 ## Checks
 
-The main assistant packages generated workflow, capability and setup references from their canonical sources. Each skill also includes the MIT license so it survives a standalone install. After changing those sources, rebuild them, then validate:
+The main assistant packages generated workflow, capability and setup references from their canonical sources. The canonical [journey design guidelines](docs/journey-guidelines.md) are also packaged into every skill. Each skill includes the MIT license so it survives a standalone install. After changing those sources, rebuild them, then validate:
 
 ```sh
 python3 scripts/build-assistant.py
