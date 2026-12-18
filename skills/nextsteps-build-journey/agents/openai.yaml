@@ -1,0 +1,4 @@
+interface:
+  display_name: "Build or improve a journey"
+  short_description: "Apply supported edits to a NextSteps journey"
+  default_prompt: "Use $nextsteps-build-journey to build or improve my existing NextSteps journey."

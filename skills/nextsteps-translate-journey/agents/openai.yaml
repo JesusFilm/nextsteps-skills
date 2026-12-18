@@ -1,0 +1,4 @@
+interface:
+  display_name: "Translate and adapt a journey"
+  short_description: "Translate NextSteps content and preserve its routes"
+  default_prompt: "Use $nextsteps-translate-journey to translate my NextSteps journey using our terminology."

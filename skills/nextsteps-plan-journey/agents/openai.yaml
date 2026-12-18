@@ -1,0 +1,4 @@
+interface:
+  display_name: "Plan a journey"
+  short_description: "Shape a NextSteps brief and branching outline"
+  default_prompt: "Use $nextsteps-plan-journey to help plan a NextSteps journey for my audience."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Review and refine a journey"
+  short_description: "Review NextSteps content, routes and follow-up"
+  default_prompt: "Use $nextsteps-review-journey to review my NextSteps journey before I share it."

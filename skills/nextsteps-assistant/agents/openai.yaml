@@ -1,0 +1,4 @@
+interface:
+  display_name: "NextSteps assistant"
+  short_description: "Choose and guide the right NextSteps workflow"
+  default_prompt: "Use $nextsteps-assistant to help me plan and work on a NextSteps journey."
