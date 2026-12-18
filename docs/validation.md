@@ -23,3 +23,7 @@ Automated checks can be repeated with the commands in [Contributing](../CONTRIBU
 The design-guidance update was checked with two additional fictional review scenarios and isolated assistant/review installs. Local references resolved within each installed skill. Changing the canonical guide without rebuilding, or leaving a stale standalone copy, correctly failed the repository checks; rebuilding propagated the update to all five skills.
 
 An independent review exercise preserved an intentional text-first journey for an audience familiar with the Bible, an appropriate shared continuation and deliberate manual video navigation. A second exercise identified excluded plausible answers, assumed agreement, an abrupt invitation and an incomplete ending for a newcomer audience. Neither exercise made edits or claimed a conversion improvement. These are synthetic behavioral checks, not visitor-outcome measurements.
+
+## Creator-led planning
+
+An independent three-turn exercise checked the main assistant with only its installed folder. For an uncertain campus journey request it offered distinct directions and waited for the creator to choose; it then developed the selected direction. A separate precise title-edit request did not restart planning or introduce another choice menu. The exercise had no MCP connection and made no live edits.

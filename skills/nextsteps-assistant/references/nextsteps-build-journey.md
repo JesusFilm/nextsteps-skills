@@ -4,7 +4,7 @@ Source: [skills/nextsteps-build-journey/SKILL.md](https://github.com/JesusFilm/n
 
 # Build or improve a NextSteps journey
 
-Turn the creator's intent into supported edits to an existing journey. A specific, actionable request can go straight to authoring; planning is optional when the intent is already clear.
+Turn the creator's supplied or selected direction into supported edits to an existing journey. Do the heavy lifting of drafting and applying changes while preserving their intended audience, message and next step. A specific, actionable request can go straight to authoring; planning is optional when the intent is already clear.
 
 ## Establish the target and current state
 

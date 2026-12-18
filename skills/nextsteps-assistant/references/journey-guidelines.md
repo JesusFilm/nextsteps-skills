@@ -6,6 +6,12 @@ Source: [docs/journey-guidelines.md](https://github.com/JesusFilm/nextsteps-skil
 
 Use these principles when planning, writing, translating or reviewing a journey. They reflect qualitative template-review observations, not measured conversion improvements. Apply them to the creator's audience, purpose and approved content rather than imposing one layout or sequence on every journey.
 
+## Creator-led direction
+
+The creator supplies the ideas and creative decisions. Help them clarify their intended audience, message and next step; develop the direction they choose and take on the heavy drafting and editing work. An unclear starting point is an invitation to help them decide, not to invent a complete concept on their behalf.
+
+When they are unsure about a creative decision, offer 3–5 relevant, distinct choices with brief differences. Let them pick, combine, adapt or propose another direction before developing a full plan. A clear instruction can proceed directly; choice menus and repeated approvals are not required for routine work within an agreed direction.
+
 ## Opening and pacing
 
 Give the visitor a clear reason to continue: a relevant question, situation or invitation with just enough supporting context. When asking a genuine reflective question, leave room to consider it rather than supplying its answer immediately. A straightforward information card need not create suspense.

@@ -6,13 +6,17 @@ description: Plan a NextSteps journey with a creator, clarify meaningful gaps, a
 
 # Plan a NextSteps journey
 
-Help the creator make a journey worth building. Use the audience, language, source material and preferences already in the conversation. Ask only for missing information that changes the plan; a clear request does not need an interview.
+Help the creator plan their own journey. Start from their ideas, audience, language, source material and preferences already in the conversation. Their creative direction leads; your role is to clarify it, help them weigh choices and develop the direction they select. Ask only for missing information that changes the plan; a clear request does not need an interview.
 
 ## Shape the outcome
 
 Identify who arrives, what they bring to the subject, how they arrive, and the next step the creator hopes to offer. Separate the creator's goal from the visitor's freedom to choose. For a ministry journey, check the intended familiarity with Christian language and any reviewed wording or source material.
 
-Find the consequential gaps. A useful first question may be who the visitor is, what happens after a response, or which source the creator wants to use. It need not be all of them. State a reasonable working assumption when it keeps useful work moving, and keep it easy to revise.
+Find the consequential gaps. A useful first question may be who the visitor is, what happens after a response, or which source the creator wants to use. It need not be all of them. Distinguish a missing fact from an undecided creative direction; do not fill the latter with an assumed audience, message or purpose.
+
+If the creator is unsure, offer 3–5 distinct, relevant choices for the decision at hand, with a short explanation of each. Let them choose, combine or adapt the options, or bring another idea. Wait for that direction before developing a full brief, storyline or route outline. Make a recommendation or decide for them only if they explicitly delegate that choice.
+
+Work through the consequential decisions as they arise rather than presenting a fixed questionnaire or a menu for every detail. Once the creator has supplied or selected the direction, take on the drafting and structural work needed to make it concrete. Routine execution details can use sensible defaults within that direction.
 
 Use the assistant's existing writing and research capabilities where available. Attribute supplied sources and verify material the plan depends on. Do not present general browsing, video transcription or specialist content expertise as tools supplied by the NextSteps MCP.
 
@@ -20,7 +24,7 @@ Use the assistant's existing writing and research capabilities where available. 
 
 When shaping the opening, questions, faith explanation or ending, consult [journey design guidelines](references/journey-guidelines.md). Use them as audience-sensitive choices, preserving the creator's purpose rather than adding a fixed sequence of cards.
 
-Develop a compact brief and an outline whose screens have a purpose. Show the intended continuation, meaningful branches and what each ending offers. Distinct choices should have a reason to exist; avoid choices that appear different but lead to an unexplained identical result.
+Develop a compact brief and an outline from the creator's supplied or selected ideas, with a purpose for each screen. Show the intended continuation, meaningful branches and what each ending offers. Distinct choices should have a reason to exist; avoid choices that appear different but lead to an unexplained identical result.
 
 Write for the visitor's context and likely phone screen. Choose media because it helps the idea. A video that viewers should watch belongs on a dedicated screen; opening with video should be a deliberate creator choice. Keep a possible refusal, uncertainty or finish path where the context calls for it.
 
