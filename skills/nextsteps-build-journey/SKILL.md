@@ -20,6 +20,8 @@ Check whether the target is published. Explain that saving edits to a published 
 
 ## Author the requested result
 
+For substantive writing or flow changes, consult [journey design guidelines](references/journey-guidelines.md). Check transitions, honest answer choices and understandable invitations. A narrow formatting edit does not authorize rewriting approved content or adding new branches.
+
 Use meaningful screens, concise copy and intentional routes. Preserve existing IDs, content, media, explicit actions and settings outside the requested scope.
 
 - Use the current typed commands for text, buttons, spacing, card appearance, forms and navigation. Reuse permitted fonts and current feature availability.

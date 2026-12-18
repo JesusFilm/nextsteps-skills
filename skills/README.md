@@ -75,6 +75,8 @@ In a client that discovers installed skills, ask in ordinary language or name a 
 
 Bring any context your assistant does not already have, such as the intended audience, reviewed wording, source material or who will handle responses. You do not need to complete a fixed questionnaire.
 
+The [journey design guidelines](../docs/journey-guidelines.md) explain pacing, honest choices, understandable faith language, visuals and endings. Each skill includes its own installable copy and loads it when the task calls for that guidance.
+
 ## Hosted chat clients
 
 Connecting MCP does not install these skills. A hosted client may support its own instructions, files or skill mechanism. Follow that client's supported method; otherwise share the relevant skill document as task guidance. Reading a document is not the same as a persistent installation, and it does not add tools to the client.

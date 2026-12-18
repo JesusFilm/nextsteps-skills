@@ -17,3 +17,9 @@ Checked on 18 December 2026. These results cover repository packaging and synthe
 The translation exercise used provisional language and did not validate linguistic accuracy. A review-before-application clarification was added after the exercise so the skill explicitly presents proposed changes, preserved content and missing inputs before saving.
 
 Automated checks can be repeated with the commands in [Contributing](../CONTRIBUTING.md). Live client acceptance and staging evidence remain on the [current features page](current-features.md#implementation-and-verification).
+
+## Journey design guidance
+
+The design-guidance update was checked with two additional fictional review scenarios and isolated assistant/review installs. Local references resolved within each installed skill. Changing the canonical guide without rebuilding, or leaving a stale standalone copy, correctly failed the repository checks; rebuilding propagated the update to all five skills.
+
+An independent review exercise preserved an intentional text-first journey for an audience familiar with the Bible, an appropriate shared continuation and deliberate manual video navigation. A second exercise identified excluded plausible answers, assumed agreement, an abrupt invitation and an incomplete ending for a newcomer audience. Neither exercise made edits or claimed a conversion improvement. These are synthetic behavioral checks, not visitor-outcome measurements.

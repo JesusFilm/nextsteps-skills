@@ -16,6 +16,8 @@ Use the assistant's existing writing and research capabilities where available. 
 
 ## Make the route understandable
 
+When shaping the opening, questions, faith explanation or ending, consult [journey design guidelines](journey-guidelines.md). Use them as audience-sensitive choices, preserving the creator's purpose rather than adding a fixed sequence of cards.
+
 Develop a compact brief and an outline whose screens have a purpose. Show the intended continuation, meaningful branches and what each ending offers. Distinct choices should have a reason to exist; avoid choices that appear different but lead to an unexplained identical result.
 
 Write for the visitor's context and likely phone screen. Choose media because it helps the idea. A video that viewers should watch belongs on a dedicated screen; opening with video should be a deliberate creator choice. Keep a possible refusal, uncertainty or finish path where the context calls for it.

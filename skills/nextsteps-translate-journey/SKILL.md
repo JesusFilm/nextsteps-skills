@@ -22,6 +22,8 @@ When the creator asks to review before application, show the proposed changes by
 
 ## Translate without changing the interaction accidentally
 
+Use [journey design guidelines](references/journey-guidelines.md#translation-and-review) when translating tone, options and calls to action. Preserve the intent of the source interaction; report design concerns separately unless adaptation is requested.
+
 Preserve block IDs, branch destinations, contact details, integration IDs, tracking, media and unrelated settings unless the creator asks to change them. Keep approved text unchanged when applying narrowly scoped reviewer feedback.
 
 Use supplied terminology and an appropriate level of formality. For ministry content, make uncertainty about theological or culturally loaded terms visible to the creator; specialist accuracy needs appropriate review. Back-translation can help discussion but does not certify correctness.

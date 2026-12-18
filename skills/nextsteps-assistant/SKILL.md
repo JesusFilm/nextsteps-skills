@@ -37,6 +37,8 @@ Read the relevant local reference before carrying out its workflow. They are pac
 
 Use more than one reference when the task spans stages. The same conversation can plan an outline, build it in a prepared journey, translate it and review it. Each transition should follow the creator's intent and actual tool availability. Keep proposals, saves, private preview and publication distinct.
 
+For decisions about pacing, choices, explanations, visuals or endings, use the local [journey design guidelines](references/journey-guidelines.md). These are qualitative guidance, not conversion guarantees or a requirement to use every suggested pattern.
+
 ## Keep track of the work
 
 Retain the target journey, purpose, language, requested changes, preserved content and unresolved decisions across the conversation. Use the tools' current activity, revision and recovery rules during substantive work. If a capability or input is missing, make progress that does not depend on it and explain the smallest useful next step.

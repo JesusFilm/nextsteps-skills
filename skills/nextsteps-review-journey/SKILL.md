@@ -16,6 +16,8 @@ Use existing audience and source context. Ask about a missing objective or follo
 
 ## Follow the visitor's choices
 
+Use [journey design guidelines](references/journey-guidelines.md) to assess pacing, acknowledgement, answer coverage, unfamiliar faith language and endings. Apply them to the actual audience and route, distinguishing preferences from faults and hypotheses from measured outcomes.
+
 Walk the intended main path, each meaningful branch and every ending. Identify missing destinations, accidental loops, unclear choices and actions whose result does not match their label. A dead end can be an intentional finish; assess whether the visitor understands it.
 
 Check whether the opening makes sense to the arriving audience, whether language assumes too much knowledge, and whether the offered next step matches the creator's purpose. If a poll offers several choices, assess whether they earn their distinction and whether the next screen responds appropriately.
