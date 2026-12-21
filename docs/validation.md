@@ -27,3 +27,13 @@ An independent review exercise preserved an intentional text-first journey for a
 ## Creator-led planning
 
 An independent three-turn exercise checked the main assistant with only its installed folder. For an uncertain campus journey request it offered distinct directions and waited for the creator to choose; it then developed the selected direction. A separate precise title-edit request did not restart planning or introduce another choice menu. The exercise had no MCP connection and made no live edits.
+
+## Watch-video workflow
+
+Checked on 21 December 2026. All six skills passed the skill-creator validator and repository checks. Skills CLI 1.11.0 discovered six entries and copied the Watch-video skill and main assistant into an isolated project. Both installations matched their source files, and every local reference resolved inside its own skill folder without a specialist build skill installed alongside it.
+
+An isolated packaging check changed the canonical build workflow. Validation rejected the stale Watch copy; rebuilding updated both the Watch and assistant copies, and the repository checks passed again.
+
+Manual dry runs covered an uncertain creator receiving four approaches before a full plan, a chosen timed transcript producing source-relative segments and separate reflection cards, an untimed or different-language transcript leaving exact timing unverified, and an editing request where the connection lacked clip controls. The planned sequence preserved the existing ending and kept unperformed saves distinct from proposals. These were self-exercised fictional scenarios, not independent agent evaluations or live playback checks.
+
+The official Watch site and the feature branch's media discovery and timing contract were inspected. No live MCP search, transcript retrieval, clip edit or video playback was verified. The [Watch skill's source notes](../skills/nextsteps-watch-videos/SKILL.md#source-review) identify the reviewed revision and limits.

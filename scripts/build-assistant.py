@@ -14,6 +14,7 @@ WORKFLOWS = (
     "nextsteps-build-journey",
     "nextsteps-translate-journey",
     "nextsteps-review-journey",
+    "nextsteps-watch-videos",
 )
 
 
@@ -55,6 +56,8 @@ def main():
         DESTINATION / "current-features.md": ROOT / "docs/current-features.md",
         DESTINATION / "setup.md": ROOT / "docs/setup.md",
     })
+    watch_build = ROOT / "skills/nextsteps-watch-videos/references/nextsteps-build-journey.md"
+    sources[watch_build] = ROOT / "skills/nextsteps-build-journey/SKILL.md"
     guidelines = ROOT / "docs/journey-guidelines.md"
     guideline_copies = {
         skill.parent / "references/journey-guidelines.md"
@@ -62,9 +65,10 @@ def main():
     }
     sources.update({target: guidelines for target in guideline_copies})
     local_links = {source: "journey-guidelines.md" for source in guideline_copies}
+    local_links[watch_build] = "nextsteps-build-journey.md"
     failures = []
     for target, source in sources.items():
-        expected = rendered(source, local_links if target.parent == DESTINATION else None)
+        expected = rendered(source, local_links)
         if args.check:
             if not target.is_file() or target.read_text(encoding="utf-8") != expected:
                 failures.append(str(target.relative_to(ROOT)))

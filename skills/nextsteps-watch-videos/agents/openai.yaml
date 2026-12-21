@@ -1,0 +1,4 @@
+interface:
+  display_name: "Use Watch videos"
+  short_description: "Find videos and plan clips with reflection questions"
+  default_prompt: "Use $nextsteps-watch-videos to help me choose Watch videos and plan natural breaks and questions for my journey."

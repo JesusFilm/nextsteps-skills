@@ -46,6 +46,8 @@ Changing the language setting alone does not translate the text or media. There 
 
 Layout, image selection and opening-screen recommendations are instructions for the assistant. They are not guarantees that every model will make the right design choice. Provider availability, permissions, quotas and source restrictions still apply. The retired MCP-specific browser upload link is not the current upload path; normal Admin uploads remain a manual alternative.
 
+The [Watch-video skill](../skills/nextsteps-watch-videos/SKILL.md) adds guidance for official-site discovery, transcript-based breaks and questions between video cards. It does not add a transcript retrieval tool or change which media operations the connection supports. Its source-review notes are separate from this page's baseline.
+
 ## What creators see in Admin
 
 - **AI agent active.** A green editor status indicates agent work, including substantive planning. Activity expires after inactivity. It is informational and people can continue editing.

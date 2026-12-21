@@ -4,7 +4,7 @@ This page separates the next work on the skills suite from active work on the un
 
 ## Skills suite
 
-The initial version contains a main assistant skill, four specialist workflows for planning, building, translation and review, the skills home page, setup instructions and examples. Next, use them with experienced creators and improve the parts that cause real friction:
+The suite contains a main assistant skill, five specialist workflows for planning, building, Watch videos, translation and review, the skills home page, setup instructions and examples. Next, use them with experienced creators and improve the parts that cause real friction:
 
 - Check how well assistants find the right skill from the home page and ordinary requests.
 - Exercise the workflows with real pilot journeys and different languages, keeping source and translated versions clear.

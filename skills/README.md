@@ -12,15 +12,16 @@ Planning works without an MCP connection; saving changes requires the connection
 
 | You want to… | Skill | Useful result |
 | --- | --- | --- |
-| Get help in ordinary conversation, including choosing what to do next | [NextSteps assistant](nextsteps-assistant/SKILL.md) | One entry point with all four workflows bundled and loaded as needed. Recommended for most creators. |
+| Get help in ordinary conversation, including choosing what to do next | [NextSteps assistant](nextsteps-assistant/SKILL.md) | One entry point with all five specialist workflows bundled and loaded as needed. Recommended for most creators. |
 | Work out what a journey should achieve and how it should flow | [Plan a journey](nextsteps-plan-journey/SKILL.md) | A brief and connected route outline based on your audience, intent and existing context. |
 | Turn an outline into cards, or change an existing journey | [Build or improve a journey](nextsteps-build-journey/SKILL.md) | Supported saved edits, with unrelated content preserved. |
+| Find Watch videos and shape a journey around them | [Use Watch videos](nextsteps-watch-videos/SKILL.md) | Verified sources and languages, transcript-based breaks, and questions between video cards. |
 | Translate a journey or apply language-review feedback | [Translate and adapt a journey](nextsteps-translate-journey/SKILL.md) | Translated supported fields, the correct language setting, and a list of unresolved content or media. |
 | Assess a journey and decide what needs refining | [Review and refine a journey](nextsteps-review-journey/SKILL.md) | Specific findings across routes, copy, layout, media and follow-up. |
 
-The assistant skill alone includes all four workflows and is the simplest installation for most people. The specialist skills are useful when you want a focused entry point or your client selects them directly. Install a relevant subset or all five if you want every entry point. Each skill works independently; the assistant uses packaged references rather than requiring the specialist skills to be installed alongside it.
+The assistant skill alone includes all five specialist workflows and is the simplest installation for most people. The specialist skills are useful when you want a focused entry point or your client selects them directly. Install a relevant subset or all six if you want every entry point. Each skill works independently; the assistant uses packaged references rather than requiring the specialist skills to be installed alongside it.
 
-An assistant choosing skills should use the task and available creator context. Reading this catalog alone is not a request to install or edit anything. When installation is requested, choose the relevant skills, explain the selection briefly, and use the client's normal project or personal skill location. Confirm an installation only after verifying the files are discoverable. A request to install the full suite includes the five skills in this repository, not every other agent supported by an installer.
+An assistant choosing skills should use the task and available creator context. Reading this catalog alone is not a request to install or edit anything. When installation is requested, choose the relevant skills, explain the selection briefly, and use the client's normal project or personal skill location. Confirm an installation only after verifying the files are discoverable. A request to install the full suite includes the six skills in this repository, not every other agent supported by an installer.
 
 ## Install with a supported local agent
 
@@ -50,13 +51,14 @@ For a focused task, install only translation for Codex:
 npx skills add JesusFilm/nextsteps-skills --skill nextsteps-translate-journey --agent codex
 ```
 
-To install all five entry points for one agent explicitly:
+To install all six entry points for one agent explicitly:
 
 ```sh
 npx skills add JesusFilm/nextsteps-skills \
   --skill nextsteps-assistant \
   --skill nextsteps-plan-journey \
   --skill nextsteps-build-journey \
+  --skill nextsteps-watch-videos \
   --skill nextsteps-translate-journey \
   --skill nextsteps-review-journey \
   --agent codex
@@ -72,6 +74,7 @@ In a client that discovers installed skills, ask in ordinary language or name a 
 
 - Help plan a short journey for students who are curious about prayer.
 - Build this outline in the existing AI-enabled journey, keeping the current contact destination.
+- Help me find a Watch video, choose natural breaks and write reflection questions between the video cards.
 - Translate this journey into Japanese using our reviewed terminology, preserving the routes.
 - Review this journey for dead ends, unclear choices and text that is too long on mobile.
 
