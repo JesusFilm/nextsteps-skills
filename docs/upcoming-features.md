@@ -14,6 +14,18 @@ The initial version contains a main assistant skill, four specialist workflows f
 
 The suite is maintained under [Create skills suite for using the NextSteps MCP](https://github.com/JesusFilm/core/issues/11085). The repository's [plan](plan.md) records its initial structure and scope.
 
+## Shared video search for the editor and MCP
+
+Explore bringing the updated Watch search to the NextSteps editor’s Video Library and to MCP. Creators and assistants could find the same Jesus Film videos by title, topic, and language. Results should follow Journeys visibility rules and resolve to the exact catalog video and language version. Keep the existing checks that the selected stream can be used on a card.
+
+Compare the same searches in the editor and MCP, then verify that an eligible result can be attached and played.
+
+## Image Library and Image History in MCP
+
+Explore letting assistants find and reuse images from the Image Library and a journey’s Image History. This would help creators reuse existing visuals when building or updating cards. Apply the same access rules as the editor and make each source discoverable when the connection can use it.
+
+Verify that an assistant can reuse an eligible image from each source and that images outside the connection’s access stay unavailable.
+
 ## Active MCP work
 
 The following links are the source of current work status. Their appearance here does not mean the changes are already deployed.
