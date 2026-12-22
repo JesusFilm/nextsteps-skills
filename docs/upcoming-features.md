@@ -26,6 +26,10 @@ Explore letting assistants find and reuse images from the Image Library and a jo
 
 Verify that an assistant can reuse an eligible image from each source and that images outside the connection’s access stay unavailable.
 
+## Copy links to individual cards
+
+Let creators copy a direct link to a specific card in a journey, making it easier to share that card or point someone to it. Define whether the link opens the editor, preview or published journey, then verify that it opens the intended card with the appropriate journey access.
+
 ## Active MCP work
 
 The following links are the source of current work status. Their appearance here does not mean the changes are already deployed.
